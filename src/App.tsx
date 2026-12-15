@@ -1,5 +1,7 @@
 
 import { Code2, Users, Mail, ArrowUpRight } from "lucide-react";
+import "./App.css";
+
 function App() {
   return (
     <div className="portfolio">
@@ -22,6 +24,7 @@ function App() {
       </header>
 
       <main>
+        {/* INÍCIO */}
         <section className="hero" id="inicio">
           <div className="hero-content">
             <span className="availability">
@@ -66,7 +69,7 @@ function App() {
               </a>
 
               <a
-                href="https://www.linkedin.com/"
+                href="https://linkedin.com/in/tiagomadeirasilva"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
@@ -80,19 +83,21 @@ function App() {
             <div className="code-circle">
               <span>{"<"}</span> code <span>{"/>"}</span>
             </div>
+
             <div className="decoration-card">
               <small>TECNOLOGIAS</small>
               <strong>Java · Python</strong>
               <strong>React · C#</strong>
             </div>
           </div>
-
         </section>
 
-        {/* SOBRE */}
         <section className="content-section" id="sobre">
           <span className="section-label">01 / SOBRE MIM</span>
-          <h2>Conheça um pouco <span>sobre mim.</span></h2>
+
+          <h2>
+            Conheça um pouco <span>sobre mim.</span>
+          </h2>
 
           <p>
             Sou formado em Análise e Desenvolvimento de Sistemas pela
@@ -108,10 +113,12 @@ function App() {
           </p>
         </section>
 
-        {/* HABILIDADES */}
         <section className="content-section" id="habilidades">
           <span className="section-label">02 / HABILIDADES</span>
-          <h2>Tecnologias que <span>utilizo.</span></h2>
+
+          <h2>
+            Tecnologias que <span>utilizo.</span>
+          </h2>
 
           <div className="skills-list">
             <div className="skill-item">
@@ -136,56 +143,114 @@ function App() {
           </div>
         </section>
 
-        {/* PROJETOS */}
         <section className="content-section" id="projetos">
           <span className="section-label">03 / PROJETOS</span>
-          <h2>Projetos <span>em destaque.</span></h2>
+
+          <h2>
+            Projetos <span>em destaque.</span>
+          </h2>
+
+          <p className="section-description">
+            Alguns projetos desenvolvidos para aplicar conhecimentos
+            e construir soluções utilizando diferentes tecnologias.
+          </p>
 
           <div className="projects-list">
             <article className="project-item">
-              <span className="project-number">01</span>
-              <h3>Sistema de Gestão Escolar C.B.B.P.</h3>
+              <span className="project-number">
+                01 / FULL STACK
+              </span>
+
+              <h3>
+                Sistema de Gestão Escolar C.B.B.P.
+              </h3>
+
               <p>
-                Sistema full-stack para gestão escolar, com funcionalidades
-                acadêmicas, autenticação e controle de permissões.
+                Sistema web full-stack desenvolvido para auxiliar
+                na administração de uma instituição de ensino.
+                Possui módulos de gerenciamento de alunos,
+                professores, usuários, calendário escolar,
+                frequência e avaliações.
               </p>
+
+              <p>
+                A aplicação também conta com autenticação,
+                controle de acesso baseado em perfis e permissões,
+                integração entre frontend e backend e gerenciamento
+                de dados acadêmicos.
+              </p>
+
               <div className="project-tags">
-                Python · FastAPI · React · TypeScript · PostgreSQL
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>PostgreSQL</span>
+                <span>SQLAlchemy</span>
               </div>
+
               <a
                 href="https://github.com/Tiago-MdrS/Gestao_Escolar"
                 target="_blank"
                 rel="noreferrer"
+                className="project-link"
               >
-                Ver projeto <ArrowUpRight size={15} />
+                <Code2 size={17} />
+                Ver repositório
+                <ArrowUpRight size={16} />
               </a>
             </article>
 
             <article className="project-item">
-              <span className="project-number">02</span>
+              <span className="project-number">
+                02 / APLICAÇÃO DESKTOP
+              </span>
+
               <h3>Finance Control</h3>
+
               <p>
-                Aplicação em Java para controle de receitas, despesas,
-                consulta de saldo e histórico de transações.
+                Aplicação desktop desenvolvida em Java para
+                gerenciamento financeiro pessoal. Permite
+                consultar saldo, registrar receitas e despesas
+                e acompanhar o histórico de transações.
               </p>
+
+              <p>
+                O projeto utiliza programação orientada a objetos,
+                separação de responsabilidades entre classes,
+                validação de operações financeiras e registro
+                de data e hora das transações.
+              </p>
+
               <div className="project-tags">
-                Java · Programação Orientada a Objetos
+                <span>Java</span>
+                <span>POO</span>
+                <span>LocalDateTime</span>
+                <span>NumberFormat</span>
               </div>
+
               <a
                 href="https://github.com/Tiago-MdrS/Estudos_JAVA"
                 target="_blank"
                 rel="noreferrer"
+                className="project-link"
               >
-                Ver projeto <ArrowUpRight size={15} />
+                <Code2 size={17} />
+                Ver repositório
+                <ArrowUpRight size={16} />
               </a>
             </article>
           </div>
         </section>
 
-        {/* CONTATO */}
-        <section className="content-section contact-section" id="contato">
+        <section
+          className="content-section contact-section"
+          id="contato"
+        >
           <span className="section-label">04 / CONTATO</span>
+
           <h2>Vamos conversar?</h2>
+
           <p>
             Estou aberto a oportunidades e novos desafios na área
             de desenvolvimento de software.
@@ -200,6 +265,26 @@ function App() {
         </section>
       </main>
 
+      {/* RODAPÉ */}
+      <footer className="footer">
+        <a href="#inicio" className="logo">
+          TM<span>.</span>
+        </a>
+
+        <p>
+          © {new Date().getFullYear()} Tiago Madeira Silva.
+          Todos os direitos reservados.
+        </p>
+
+        <a
+          href="https://github.com/Tiago-MdrS"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <Code2 size={18} />
+          GitHub
+        </a>
+      </footer>
     </div>
   );
 }
